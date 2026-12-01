@@ -1,31 +1,31 @@
 {
   "version": 2,
-  "updated": "2026-12-01T03:00:29Z",
+  "updated": "2026-12-01T03:30:30Z",
   "rates": [
     {
       "id": "vasu",
       "name": "Vasu Exchange",
       "ok": true,
       "buy": {
-        "USD": 33.75,
+        "USD": 33.83,
         "EUR": 36.8,
-        "AUD": 22.25,
-        "CNY": 5.06
+        "AUD": 22.3,
+        "CNY": 5.07
       },
-      "fetchedAt": "2026-12-01T03:00:29Z"
+      "fetchedAt": "2026-12-01T03:30:30Z"
     },
     {
       "id": "k79",
       "name": "K79 Exchange",
       "ok": true,
       "buy": {
-        "USD": 33.55,
-        "EUR": 36.55,
+        "USD": 33.7,
+        "EUR": 36.65,
         "AUD": 22.15,
-        "CNY": 5.07
+        "CNY": 5.08
       },
-      "fetchedAt": "2026-12-01T03:00:29Z",
-      "siteTime": "2026-12-01 09:55:32 +07:00 (site)"
+      "fetchedAt": "2026-12-01T03:30:30Z",
+      "siteTime": "2026-12-01 10:07:09 +07:00 (site)"
     },
     {
       "id": "superrich_th",
@@ -38,24 +38,24 @@
       "name": "SuperRich 1965",
       "ok": true,
       "buy": {
-        "USD": 33.83,
+        "USD": 33.82,
         "EUR": 36.8,
         "AUD": 22.3,
         "CNY": 5.08
       },
-      "fetchedAt": "2026-12-01T03:00:29Z"
+      "fetchedAt": "2026-12-01T03:30:30Z"
     },
     {
       "id": "siam_exchange",
       "name": "Siam Exchange",
       "ok": true,
       "buy": {
-        "USD": 33.79,
+        "USD": 33.83,
         "EUR": 36.8,
-        "AUD": 22.35
+        "AUD": 22.3
       },
-      "fetchedAt": "2026-12-01T03:00:29Z",
-      "siteTime": "CashChanger board \u00b7 16 hours ago",
+      "fetchedAt": "2026-12-01T03:30:30Z",
+      "siteTime": "CashChanger board \u00b7 31 minutes ago",
       "source": "via CashChanger"
     }
   ]
