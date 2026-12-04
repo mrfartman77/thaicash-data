@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-04T09:00:15Z",
+  "updated": "2026-12-04T09:30:12Z",
   "rates": [
     {
       "id": "vasu",
@@ -12,7 +12,7 @@
         "AUD": 22.3,
         "CNY": 5.08
       },
-      "fetchedAt": "2026-12-04T09:00:15Z"
+      "fetchedAt": "2026-12-04T09:30:12Z"
     },
     {
       "id": "k79",
@@ -24,7 +24,7 @@
         "AUD": 22.15,
         "CNY": 5.08
       },
-      "fetchedAt": "2026-12-04T09:00:15Z",
+      "fetchedAt": "2026-12-04T09:30:12Z",
       "siteTime": "2026-12-04 15:34:35 +07:00 (site)"
     },
     {
@@ -43,19 +43,19 @@
         "AUD": 22.3,
         "CNY": 5.09
       },
-      "fetchedAt": "2026-12-04T09:00:15Z"
+      "fetchedAt": "2026-12-04T09:30:12Z"
     },
     {
       "id": "siam_exchange",
       "name": "Siam Exchange",
       "ok": true,
       "buy": {
-        "USD": 33.97,
+        "USD": 33.95,
         "EUR": 36.65,
         "AUD": 22.3
       },
-      "fetchedAt": "2026-12-04T09:00:15Z",
-      "siteTime": "CashChanger board \u00b7 1 hour ago",
+      "fetchedAt": "2026-12-04T09:30:12Z",
+      "siteTime": "CashChanger board \u00b7 57 minutes ago",
       "source": "via CashChanger"
     }
   ]
