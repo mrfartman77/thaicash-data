@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-07T02:01:04Z",
+  "updated": "2026-12-07T02:31:03Z",
   "rates": [
     {
       "id": "vasu",
@@ -12,7 +12,7 @@
         "AUD": 22.2,
         "CNY": 5.07
       },
-      "fetchedAt": "2026-12-07T02:01:04Z"
+      "fetchedAt": "2026-12-07T02:31:03Z"
     },
     {
       "id": "k79",
@@ -20,12 +20,12 @@
       "ok": true,
       "buy": {
         "USD": 33.55,
-        "EUR": 36.25,
+        "EUR": 36.35,
         "AUD": 22.05,
-        "CNY": 5.07
+        "CNY": 5.08
       },
-      "fetchedAt": "2026-12-07T02:01:04Z",
-      "siteTime": "2026-12-07 07:23:55 +07:00 (site)"
+      "fetchedAt": "2026-12-07T02:31:03Z",
+      "siteTime": "2026-12-07 09:08:12 +07:00 (site)"
     },
     {
       "id": "superrich_th",
@@ -38,12 +38,12 @@
       "name": "SuperRich 1965",
       "ok": true,
       "buy": {
-        "USD": 33.83,
-        "EUR": 36.45,
-        "AUD": 22.05,
-        "CNY": 5.07
+        "USD": 33.9,
+        "EUR": 36.6,
+        "AUD": 22.2,
+        "CNY": 5.1
       },
-      "fetchedAt": "2026-12-07T02:01:04Z"
+      "fetchedAt": "2026-12-07T02:31:03Z"
     },
     {
       "id": "siam_exchange",
