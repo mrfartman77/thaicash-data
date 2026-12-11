@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-11T04:00:36Z",
+  "updated": "2026-12-11T04:30:35Z",
   "rates": [
     {
       "id": "vasu",
@@ -12,7 +12,7 @@
         "AUD": 21.95,
         "CNY": 5.07
       },
-      "fetchedAt": "2026-12-11T04:00:36Z"
+      "fetchedAt": "2026-12-11T04:30:35Z"
     },
     {
       "id": "k79",
@@ -24,14 +24,14 @@
         "AUD": 21.85,
         "CNY": 5.065
       },
-      "fetchedAt": "2026-12-11T04:00:36Z",
+      "fetchedAt": "2026-12-11T04:30:35Z",
       "siteTime": "2026-12-11 10:48:53 +07:00 (site)"
     },
     {
       "id": "superrich_th",
       "name": "SuperRich Thailand",
       "ok": false,
-      "reason": "fetch failed: HTTPError"
+      "reason": "fetch failed: TimeoutError"
     },
     {
       "id": "superrich_1965",
@@ -41,9 +41,9 @@
         "USD": 33.93,
         "EUR": 36.5,
         "AUD": 21.95,
-        "CNY": 5.08
+        "CNY": 5.09
       },
-      "fetchedAt": "2026-12-11T04:00:36Z"
+      "fetchedAt": "2026-12-11T04:30:35Z"
     },
     {
       "id": "siam_exchange",
@@ -54,7 +54,7 @@
         "EUR": 36.55,
         "AUD": 21.95
       },
-      "fetchedAt": "2026-12-11T04:00:36Z",
+      "fetchedAt": "2026-12-11T04:30:35Z",
       "siteTime": "CashChanger board \u00b7 1 hour ago",
       "source": "via CashChanger"
     }
