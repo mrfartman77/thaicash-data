@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-12T10:00:34Z",
+  "updated": "2026-12-12T10:30:35Z",
   "rates": [
     {
       "id": "vasu",
@@ -12,7 +12,7 @@
         "AUD": 21.95,
         "CNY": 5.06
       },
-      "fetchedAt": "2026-12-12T10:00:34Z"
+      "fetchedAt": "2026-12-12T10:30:35Z"
     },
     {
       "id": "k79",
@@ -24,7 +24,7 @@
         "AUD": 21.85,
         "CNY": 5.065
       },
-      "fetchedAt": "2026-12-12T10:00:34Z",
+      "fetchedAt": "2026-12-12T10:30:35Z",
       "siteTime": "2026-12-12 14:17:16 +07:00 (site)"
     },
     {
@@ -38,12 +38,12 @@
       "name": "SuperRich 1965",
       "ok": true,
       "buy": {
-        "USD": 33.83,
-        "EUR": 36.4,
-        "AUD": 21.95,
-        "CNY": 5.08
+        "USD": 33.7,
+        "EUR": 36.25,
+        "AUD": 21.8,
+        "CNY": 5.06
       },
-      "fetchedAt": "2026-12-12T10:00:34Z"
+      "fetchedAt": "2026-12-12T10:30:35Z"
     },
     {
       "id": "siam_exchange",
@@ -54,7 +54,7 @@
         "EUR": 36.4,
         "AUD": 22.0
       },
-      "fetchedAt": "2026-12-12T10:00:34Z",
+      "fetchedAt": "2026-12-12T10:30:35Z",
       "siteTime": "CashChanger board \u00b7 7 hours ago",
       "source": "via CashChanger"
     }
