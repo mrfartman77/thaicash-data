@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-15T05:30:14Z",
+  "updated": "2026-12-15T06:00:17Z",
   "rates": [
     {
       "id": "vasu",
@@ -12,20 +12,20 @@
         "AUD": 21.75,
         "CNY": 5.08
       },
-      "fetchedAt": "2026-12-15T05:30:14Z"
+      "fetchedAt": "2026-12-15T06:00:17Z"
     },
     {
       "id": "k79",
       "name": "K79 Exchange",
       "ok": true,
       "buy": {
-        "USD": 33.75,
-        "EUR": 36.2,
-        "AUD": 21.65,
-        "CNY": 5.085
+        "USD": 33.73,
+        "EUR": 36.15,
+        "AUD": 21.6,
+        "CNY": 5.08
       },
-      "fetchedAt": "2026-12-15T05:30:14Z",
-      "siteTime": "2026-12-15 12:25:15 +07:00 (site)"
+      "fetchedAt": "2026-12-15T06:00:17Z",
+      "siteTime": "2026-12-15 12:46:48 +07:00 (site)"
     },
     {
       "id": "superrich_th",
@@ -38,12 +38,12 @@
       "name": "SuperRich 1965",
       "ok": true,
       "buy": {
-        "USD": 33.9,
-        "EUR": 36.35,
+        "USD": 33.85,
+        "EUR": 36.3,
         "AUD": 21.75,
         "CNY": 5.09
       },
-      "fetchedAt": "2026-12-15T05:30:14Z"
+      "fetchedAt": "2026-12-15T06:00:17Z"
     },
     {
       "id": "siam_exchange",
@@ -54,7 +54,7 @@
         "EUR": 36.35,
         "AUD": 21.8
       },
-      "fetchedAt": "2026-12-15T05:30:14Z",
+      "fetchedAt": "2026-12-15T06:00:17Z",
       "siteTime": "CashChanger board \u00b7 2 hours ago",
       "source": "via CashChanger"
     }
