@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-21T15:01:05Z",
+  "updated": "2026-12-21T15:30:49Z",
   "rates": [
     {
       "id": "vasu",
@@ -12,20 +12,13 @@
         "AUD": 22.0,
         "CNY": 5.08
       },
-      "fetchedAt": "2026-12-21T15:01:05Z"
+      "fetchedAt": "2026-12-21T15:30:49Z"
     },
     {
       "id": "k79",
       "name": "K79 Exchange",
-      "ok": true,
-      "buy": {
-        "USD": 33.95,
-        "EUR": 36.25,
-        "AUD": 21.85,
-        "CNY": 5.085
-      },
-      "fetchedAt": "2026-12-21T15:01:05Z",
-      "siteTime": "2026-12-21 18:11:17 +07:00 (site)"
+      "ok": false,
+      "reason": "fetch failed: URLError"
     },
     {
       "id": "superrich_th",
@@ -47,8 +40,8 @@
         "USD": 34.14,
         "EUR": 36.4
       },
-      "fetchedAt": "2026-12-21T15:01:05Z",
-      "siteTime": "CashChanger board \u00b7 4 hours ago",
+      "fetchedAt": "2026-12-21T15:30:49Z",
+      "siteTime": "CashChanger board \u00b7 5 hours ago",
       "source": "via CashChanger"
     }
   ]
