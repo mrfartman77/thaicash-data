@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-21T05:22:33Z",
+  "updated": "2026-12-21T05:30:45Z",
   "rates": [
     {
       "id": "vasu",
@@ -12,7 +12,7 @@
         "AUD": 21.95,
         "CNY": 5.08
       },
-      "fetchedAt": "2026-12-21T05:22:33Z"
+      "fetchedAt": "2026-12-21T05:30:45Z"
     },
     {
       "id": "k79",
@@ -24,8 +24,8 @@
         "AUD": 21.85,
         "CNY": 5.085
       },
-      "fetchedAt": "2026-12-21T05:22:33Z",
-      "siteTime": "2026-12-21 11:38:36 +07:00 (site)"
+      "fetchedAt": "2026-12-21T05:30:45Z",
+      "siteTime": "2026-12-21 12:28:41 +07:00 (site)"
     },
     {
       "id": "superrich_th",
@@ -47,8 +47,8 @@
         "USD": 34.08,
         "EUR": 36.35
       },
-      "fetchedAt": "2026-12-21T05:22:33Z",
-      "siteTime": "CashChanger board \u00b7 50 minutes ago",
+      "fetchedAt": "2026-12-21T05:30:45Z",
+      "siteTime": "CashChanger board \u00b7 58 minutes ago",
       "source": "via CashChanger"
     }
   ]
