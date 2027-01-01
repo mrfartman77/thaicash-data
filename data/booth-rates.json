@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2027-01-01T02:31:16Z",
+  "updated": "2027-01-01T03:01:01Z",
   "rates": [
     {
       "id": "vasu",
@@ -12,7 +12,7 @@
         "AUD": 21.9,
         "CNY": 5.06
       },
-      "fetchedAt": "2027-01-01T02:31:16Z"
+      "fetchedAt": "2027-01-01T03:01:01Z"
     },
     {
       "id": "k79",
@@ -24,7 +24,7 @@
         "AUD": 21.7,
         "CNY": 5.06
       },
-      "fetchedAt": "2027-01-01T02:31:16Z",
+      "fetchedAt": "2027-01-01T03:01:01Z",
       "siteTime": "2027-01-01 09:23:31 +07:00 (site)"
     },
     {
@@ -48,7 +48,7 @@
         "EUR": 35.9,
         "AUD": 21.9
       },
-      "fetchedAt": "2027-01-01T02:31:16Z",
+      "fetchedAt": "2027-01-01T03:01:01Z",
       "siteTime": "CashChanger board \u00b7 1 day ago",
       "source": "via CashChanger"
     }
