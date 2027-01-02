@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2027-01-02T18:30:57Z",
+  "updated": "2027-01-02T19:00:57Z",
   "rates": [
     {
       "id": "vasu",
@@ -18,7 +18,7 @@
         "AUD": 21.75,
         "CNY": 5.06
       },
-      "fetchedAt": "2027-01-02T18:30:57Z",
+      "fetchedAt": "2027-01-02T19:00:57Z",
       "siteTime": "2027-01-02 10:23:37 +07:00 (site)"
     },
     {
@@ -40,7 +40,7 @@
       "buy": {
         "USD": 33.93
       },
-      "fetchedAt": "2027-01-02T18:30:57Z",
+      "fetchedAt": "2027-01-02T19:00:57Z",
       "siteTime": "CashChanger board \u00b7 12 hours ago",
       "source": "via CashChanger"
     }
