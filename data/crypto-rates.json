@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "updated": "2027-01-02T09:01:06Z",
+  "updated": "2027-01-02T09:31:07Z",
   "rates": [
     {
       "id": "binance_th_usdt",
       "name": "Binance TH",
       "ok": true,
       "thbPerUsdt": 34.18,
-      "fetchedAt": "2027-01-02T09:01:06Z"
+      "fetchedAt": "2027-01-02T09:31:07Z"
     },
     {
       "id": "bitkub_usdt",
       "name": "Bitkub",
       "ok": true,
-      "thbPerUsdt": 34.17,
-      "fetchedAt": "2027-01-02T09:01:06Z"
+      "thbPerUsdt": 34.18,
+      "fetchedAt": "2027-01-02T09:31:07Z"
     },
     {
       "id": "bitazza_usdt",
       "name": "Bitazza",
       "ok": true,
       "thbPerUsdt": 34.18,
-      "fetchedAt": "2027-01-02T09:01:06Z"
+      "fetchedAt": "2027-01-02T09:31:07Z"
     }
   ]
 }
